@@ -1,0 +1,461 @@
+{
+  "categories": [
+    {
+      "id": "electronics",
+      "name": "Electronics",
+      "icon": "phone-portrait",
+      "color": "#FF6B00",
+      "itemCount": 1234,
+      "description": "Latest gadgets and electronic devices",
+      "products": [
+        {
+          "id": "elec001",
+          "name": "Smart Watch Pro",
+          "price": 299,
+          "originalPrice": 399,
+          "discount": 25,
+          "rating": 4.5,
+          "reviews": 1250,
+          "image": "watch",
+          "description": "Advanced fitness tracking with heart rate monitor",
+          "features": ["Heart Rate Monitor", "GPS Tracking", "Water Resistant", "7-Day Battery"],
+          "inStock": true,
+          "category": "electronics"
+        },
+        {
+          "id": "elec002",
+          "name": "Wireless Headphones",
+          "price": 199,
+          "originalPrice": 299,
+          "discount": 33,
+          "rating": 4.8,
+          "reviews": 2340,
+          "image": "headset",
+          "description": "Premium noise-cancelling wireless headphones",
+          "features": ["Active Noise Cancellation", "30Hr Battery", "Quick Charge", "Premium Sound"],
+          "inStock": true,
+          "category": "electronics"
+        },
+        {
+          "id": "elec003",
+          "name": "Laptop Pro 15\"",
+          "price": 999,
+          "originalPrice": 1299,
+          "discount": 23,
+          "rating": 4.7,
+          "reviews": 890,
+          "image": "laptop",
+          "description": "High-performance laptop for professionals",
+          "features": ["16GB RAM", "512GB SSD", "Intel i7", "Full HD Display"],
+          "inStock": true,
+          "category": "electronics"
+        },
+        {
+          "id": "elec004",
+          "name": "4K Camera",
+          "price": 599,
+          "originalPrice": 799,
+          "discount": 25,
+          "rating": 4.6,
+          "reviews": 567,
+          "image": "camera",
+          "description": "Professional 4K video camera",
+          "features": ["4K Video", "24MP Sensor", "Image Stabilization", "Wi-Fi Enabled"],
+          "inStock": true,
+          "category": "electronics"
+        },
+        {
+          "id": "elec005",
+          "name": "Smartphone X Pro",
+          "price": 799,
+          "originalPrice": 999,
+          "discount": 20,
+          "rating": 4.9,
+          "reviews": 3450,
+          "image": "phone-portrait",
+          "description": "Latest flagship smartphone with AI camera",
+          "features": ["6.7\" AMOLED", "108MP Camera", "5G Support", "Fast Charging"],
+          "inStock": true,
+          "category": "electronics"
+        }
+      ]
+    },
+    {
+      "id": "fashion",
+      "name": "Fashion",
+      "icon": "shirt",
+      "color": "#FF8C00",
+      "itemCount": 2456,
+      "description": "Trendy clothing and accessories",
+      "products": [
+        {
+          "id": "fash001",
+          "name": "Cotton T-Shirt",
+          "price": 25,
+          "originalPrice": 35,
+          "discount": 29,
+          "rating": 4.3,
+          "reviews": 890,
+          "image": "shirt",
+          "description": "Comfortable 100% cotton t-shirt",
+          "features": ["100% Cotton", "Machine Washable", "Multiple Colors", "Breathable"],
+          "inStock": true,
+          "category": "fashion"
+        },
+        {
+          "id": "fash002",
+          "name": "Denim Jeans",
+          "price": 49,
+          "originalPrice": 79,
+          "discount": 38,
+          "rating": 4.5,
+          "reviews": 1234,
+          "image": "shirt",
+          "description": "Classic fit denim jeans",
+          "features": ["Stretchable Fabric", "Fade Resistant", "Multiple Sizes", "Durable"],
+          "inStock": true,
+          "category": "fashion"
+        },
+        {
+          "id": "fash003",
+          "name": "Leather Jacket",
+          "price": 149,
+          "originalPrice": 249,
+          "discount": 40,
+          "rating": 4.7,
+          "reviews": 567,
+          "image": "shirt",
+          "description": "Genuine leather jacket",
+          "features": ["Genuine Leather", "Inner Lining", "Multiple Pockets", "Stylish Design"],
+          "inStock": true,
+          "category": "fashion"
+        }
+      ]
+    },
+    {
+      "id": "home-garden",
+      "name": "Home & Garden",
+      "icon": "home",
+      "color": "#FFA500",
+      "itemCount": 876,
+      "description": "Everything for your home and garden",
+      "products": [
+        {
+          "id": "home001",
+          "name": "Smart LED Bulb",
+          "price": 15,
+          "originalPrice": 25,
+          "discount": 40,
+          "rating": 4.4,
+          "reviews": 678,
+          "image": "home",
+          "description": "Wi-Fi enabled smart LED bulb",
+          "features": ["Voice Control", "RGB Colors", "Energy Efficient", "App Control"],
+          "inStock": true,
+          "category": "home-garden"
+        },
+        {
+          "id": "home002",
+          "name": "Garden Tools Set",
+          "price": 45,
+          "originalPrice": 65,
+          "discount": 31,
+          "rating": 4.6,
+          "reviews": 234,
+          "image": "home",
+          "description": "Complete garden tools set",
+          "features": ["10 Pieces", "Rust Resistant", "Ergonomic Handle", "Storage Bag"],
+          "inStock": true,
+          "category": "home-garden"
+        }
+      ]
+    },
+    {
+      "id": "sports",
+      "name": "Sports",
+      "icon": "football",
+      "color": "#FF6B00",
+      "itemCount": 543,
+      "description": "Sports equipment and fitness gear",
+      "products": [
+        {
+          "id": "sport001",
+          "name": "Yoga Mat Premium",
+          "price": 29,
+          "originalPrice": 49,
+          "discount": 41,
+          "rating": 4.7,
+          "reviews": 890,
+          "image": "football",
+          "description": "Non-slip premium yoga mat",
+          "features": ["Non-Slip Surface", "Extra Thick", "Eco-Friendly", "Carrying Strap"],
+          "inStock": true,
+          "category": "sports"
+        },
+        {
+          "id": "sport002",
+          "name": "Dumbbells Set",
+          "price": 59,
+          "originalPrice": 89,
+          "discount": 34,
+          "rating": 4.5,
+          "reviews": 456,
+          "image": "football",
+          "description": "Adjustable dumbbells set",
+          "features": ["Adjustable Weight", "Rubber Grip", "Space Saving", "Durable"],
+          "inStock": true,
+          "category": "sports"
+        }
+      ]
+    },
+    {
+      "id": "books",
+      "name": "Books",
+      "icon": "book",
+      "color": "#FF8C00",
+      "itemCount": 987,
+      "description": "Best sellers and classic literature",
+      "products": [
+        {
+          "id": "book001",
+          "name": "The Great Adventure",
+          "price": 19,
+          "originalPrice": 29,
+          "discount": 34,
+          "rating": 4.8,
+          "reviews": 2340,
+          "image": "book",
+          "description": "Bestselling fiction novel",
+          "features": ["Hardcover", "500 Pages", "Illustrated", "Award Winner"],
+          "inStock": true,
+          "category": "books"
+        },
+        {
+          "id": "book002",
+          "name": "Complete Guide to Programming",
+          "price": 39,
+          "originalPrice": 59,
+          "discount": 34,
+          "rating": 4.9,
+          "reviews": 1567,
+          "image": "book",
+          "description": "Comprehensive programming guide",
+          "features": ["800 Pages", "Code Examples", "Updated Edition", "Beginner Friendly"],
+          "inStock": true,
+          "category": "books"
+        }
+      ]
+    },
+    {
+      "id": "beauty",
+      "name": "Beauty",
+      "icon": "sparkles",
+      "color": "#FFA500",
+      "itemCount": 654,
+      "description": "Beauty and personal care products",
+      "products": [
+        {
+          "id": "beauty001",
+          "name": "Skincare Kit",
+          "price": 49,
+          "originalPrice": 79,
+          "discount": 38,
+          "rating": 4.6,
+          "reviews": 1234,
+          "image": "sparkles",
+          "description": "Complete skincare routine kit",
+          "features": ["5 Products", "Natural Ingredients", "Dermatologist Tested", "All Skin Types"],
+          "inStock": true,
+          "category": "beauty"
+        },
+        {
+          "id": "beauty002",
+          "name": "Hair Dryer Pro",
+          "price": 69,
+          "originalPrice": 99,
+          "discount": 30,
+          "rating": 4.5,
+          "reviews": 678,
+          "image": "sparkles",
+          "description": "Professional hair dryer",
+          "features": ["Ionic Technology", "Multiple Heat Settings", "Cool Shot", "Lightweight"],
+          "inStock": true,
+          "category": "beauty"
+        }
+      ]
+    },
+    {
+      "id": "automotive",
+      "name": "Automotive",
+      "icon": "car",
+      "color": "#FF6B00",
+      "itemCount": 432,
+      "description": "Ride booking and automotive services",
+      "services": [
+        {
+          "id": "auto001",
+          "name": "Cab",
+          "icon": "car",
+          "description": "4-seater comfortable ride",
+          "baseRate": 15,
+          "perKm": 12,
+          "features": ["AC Available", "Professional Drivers", "GPS Tracking", "Safe & Secure"]
+        },
+        {
+          "id": "auto002",
+          "name": "Bike",
+          "icon": "bicycle",
+          "description": "Fast & economical",
+          "baseRate": 10,
+          "perKm": 8,
+          "features": ["Quick Pickup", "Economical", "Bypass Traffic", "Helmet Provided"]
+        },
+        {
+          "id": "auto003",
+          "name": "Auto",
+          "icon": "train",
+          "description": "3-seater rickshaw",
+          "baseRate": 12,
+          "perKm": 10,
+          "features": ["Local Expert Drivers", "Affordable", "Quick Service", "Traditional Experience"]
+        }
+      ]
+    },
+    {
+      "id": "health",
+      "name": "Health",
+      "icon": "heart",
+      "color": "#FF8C00",
+      "itemCount": 765,
+      "description": "Health and wellness products",
+      "products": [
+        {
+          "id": "health001",
+          "name": "Vitamin D3 Supplement",
+          "price": 19,
+          "originalPrice": 29,
+          "discount": 34,
+          "rating": 4.7,
+          "reviews": 890,
+          "image": "heart",
+          "description": "High potency vitamin D3",
+          "features": ["60 Capsules", "High Potency", "Non-GMO", "Third Party Tested"],
+          "inStock": true,
+          "category": "health"
+        },
+        {
+          "id": "health002",
+          "name": "Digital Thermometer",
+          "price": 12,
+          "originalPrice": 20,
+          "discount": 40,
+          "rating": 4.5,
+          "reviews": 567,
+          "image": "heart",
+          "description": "Fast and accurate digital thermometer",
+          "features": ["Fast Reading", "LCD Display", "Fever Alarm", "Memory Function"],
+          "inStock": true,
+          "category": "health"
+        }
+      ]
+    },
+    {
+      "id": "toys-games",
+      "name": "Toys & Games",
+      "icon": "game-controller",
+      "color": "#FFA500",
+      "itemCount": 321,
+      "description": "Fun toys and games for all ages",
+      "products": [
+        {
+          "id": "toy001",
+          "name": "Building Blocks Set",
+          "price": 35,
+          "originalPrice": 55,
+          "discount": 36,
+          "rating": 4.8,
+          "reviews": 1234,
+          "image": "game-controller",
+          "description": "Creative building blocks set",
+          "features": ["500 Pieces", "Educational", "Safe Materials", "Age 3+"],
+          "inStock": true,
+          "category": "toys-games"
+        },
+        {
+          "id": "toy002",
+          "name": "Board Game Classic",
+          "price": 25,
+          "originalPrice": 40,
+          "discount": 38,
+          "rating": 4.6,
+          "reviews": 678,
+          "image": "game-controller",
+          "description": "Classic family board game",
+          "features": ["2-6 Players", "Age 8+", "Educational", "Family Fun"],
+          "inStock": true,
+          "category": "toys-games"
+        }
+      ]
+    },
+    {
+      "id": "groceries",
+      "name": "Groceries",
+      "icon": "fast-food",
+      "color": "#FF6B00",
+      "itemCount": 1098,
+      "description": "Fresh groceries and daily essentials",
+      "products": [
+        {
+          "id": "groc001",
+          "name": "Organic Rice 5kg",
+          "price": 15,
+          "originalPrice": 20,
+          "discount": 25,
+          "rating": 4.5,
+          "reviews": 890,
+          "image": "fast-food",
+          "description": "Premium organic basmati rice",
+          "features": ["Organic", "5kg Pack", "Long Grain", "Aged Rice"],
+          "inStock": true,
+          "category": "groceries"
+        },
+        {
+          "id": "groc002",
+          "name": "Fresh Milk 1L",
+          "price": 3,
+          "originalPrice": 4,
+          "discount": 25,
+          "rating": 4.7,
+          "reviews": 2340,
+          "image": "fast-food",
+          "description": "Fresh whole milk",
+          "features": ["Fresh Daily", "Pasteurized", "Rich in Calcium", "1 Liter"],
+          "inStock": true,
+          "category": "groceries"
+        },
+        {
+          "id": "groc003",
+          "name": "Olive Oil 500ml",
+          "price": 12,
+          "originalPrice": 18,
+          "discount": 33,
+          "rating": 4.8,
+          "reviews": 567,
+          "image": "fast-food",
+          "description": "Extra virgin olive oil",
+          "features": ["Extra Virgin", "Cold Pressed", "Heart Healthy", "500ml"],
+          "inStock": true,
+          "category": "groceries"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "version": "1.0.0",
+    "lastUpdated": "2025-11-10",
+    "totalCategories": 10,
+    "totalProducts": 35,
+    "currency": "INR",
+    "currencySymbol": "₹"
+  }
+}
